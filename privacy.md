@@ -13,7 +13,7 @@ Last Chop là game bài chơi một mình với máy. Game **không thu thập, 
 
 **Không có:** tài khoản, máy chủ, quảng cáo, công cụ phân tích hay theo dõi, mua bán bằng tiền thật. App không cần kết nối mạng.
 
-**Quyền truy cập:** app chỉ xin quyền Ảnh khi bạn bấm 📷 để chọn avatar. App không dùng camera, micro hay vị trí.
+**Quyền truy cập:** app chỉ xin quyền Ảnh khi bạn bấm 📷 để chọn avatar, và quyền lưu vào Ảnh khi bạn chọn lưu video tóm tắt. App không dùng camera, micro hay vị trí.
 
 **Video tóm tắt giải:** khi bạn bấm xuất video, app ghi lại màn hình của chính app (không ghi micro). Video chỉ được chia sẻ khi bạn tự chọn nơi gửi trong bảng chia sẻ của hệ thống.
 
@@ -34,7 +34,7 @@ Last Chop is a single-player card game against computer opponents. It **does not
 
 **None of:** accounts, servers, ads, analytics or tracking, real-money purchases. The app works offline.
 
-**Permissions:** the app asks for Photos access only when you tap 📷 to pick an avatar. It does not use the camera, microphone or location.
+**Permissions:** the app asks for Photos access only when you tap 📷 to pick an avatar, and for permission to add to Photos when you choose to save a highlight video. It does not use the camera, microphone or location.
 
 **Tournament highlight video:** when you export a video, the app records its own screen (no microphone). The video is shared only where you choose in the system share sheet.
 
